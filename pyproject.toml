@@ -1,0 +1,8 @@
+[project]
+name = "cv-agent-scaffold"
+version = "0.1.0"
+description = "Antigravity CV strategist, job offer search, and interview prep workspace"
+requires-python = ">=3.11"
+dependencies = [
+    "python-docx>=1.1",
+]

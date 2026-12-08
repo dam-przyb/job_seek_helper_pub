@@ -1,0 +1,19 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+~$*.docx
+
+# Uncomment the lines below if you push this workspace to a shared or public remote
+# and want to keep your personal CV data, offers, and search results local-only:
+# profile/*
+# !profile/README.md
+# offers/*
+# !offers/README.md
+# output/*
+# !output/.gitkeep
+# preps/*
+# !preps/.gitkeep
+# searches/*
+# !searches/_ledger.md
